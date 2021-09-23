@@ -24,3 +24,4 @@
 
 
 _**Breve descripción del problema**_:
+El problema que se presenta es la elaboración de un juego de mesa para dos jugadores simultáneos, este se llama "Math Socket", el juego consiste de un tablero de mínimo 4x4 y máximo de 6x6, dentro de este deben de existir tres tipos de casillas: reto, túnel y trampa, cada una de estas tiene un función y/o movilidad especial para cada caso, la ubicación de cada una de las casillas debe de ser aleatorea, pero esta debe de mantener una proporción de 50% para las casillas de trampa y túnel y el otro para las de reto. La comunicación entre los jugadores debe de ser por medio de sockets un como servidor y otro como cliente, la jugabilidad será por turnos y cada jugador se podrá mover por el tablero con un dado que tendrá como número máximo un 4. Finalmente dado que le flujo del juego no siempre es hacia adelante, el tablero se deberá representar como una lista doblemente enlazada y los nodos de esta corresponderán a cada casilla.
