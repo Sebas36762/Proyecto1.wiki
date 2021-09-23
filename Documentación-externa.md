@@ -42,16 +42,14 @@ El problema que se presenta es la elaboración de un juego de mesa para dos juga
 
 **c. Descripción de las estructuras de datos desarrolladas:** 
 
-Singleton Pattern:
-
-DoubleLinkedList:
-
+DoubleLinkedList: 
 
 ***
 
 
 **d. Descripción detallada de los algoritmos desarrollados:**
 
+Se implementó en el desarrollo del proyecto el algortimos de "Singleton Pattern", el cual según se indica en la página Geek for Geeks(2020), "este es un patrón de diseño que restringe la instanciación de una clase a un objeto"; este patrón de diseño se utilizó en el código fuente del proyecto para la construcción del dado, dado el cual es utilizado para el movimiento aleatorea que caracteriza en una parte la jugabilidad. Singleton Pattern dentro del archivo del proyecto se encuentra en la clase **"Dice"** que a la vez se enceuntra dentro del paquete **"BoardElements"**; para su implementación primero se declaró una variable de tipo **private static** donde esta se instanciaba a si misma, seguido se creó un constructor tipo **private**, el cual se encontraría vacío, finalmente se creó un método **"public static"**, por medio del cual se instancia la clase "Dice" utilizando Dice.getInstance() desde cualquier otra clase.
 
 ***
 
