@@ -53,9 +53,7 @@ El problema que se presenta es la elaboración de un juego de mesa para dos juga
 
 **Algoritmos vitales:** Además del Singleton, el programa cuenta con algunos otros algoritmos que son vitales para su funcionamiento, y no se hace referencia a característicasespeciales o particularidades, a continuación algunos de estos:
 
-* Conexión servidor-cliente: Este algoritmo es el que crea la conexión entre los puentes dados por los sockets, en donde para su creación se utlizan métodos como `linkC` para el cliente y `linkS` para el servidor:
-
-* *  En el método `linkC` se instacia el socket donde se le da un host siendo este "LocalHost" y un puerto "7777", por medio del cual es que se da la conexión como tal, además este contiene la variable "sender" a la cual se le asigna como el canal para poder realizar la transferencia de datos.
+* Conexión servidor-cliente: Este algoritmo es el que crea la conexión entre los puentes dados por los sockets, en donde para su creación se utlizan métodos como `linkC( )` para el cliente y `linkS( )` para el servidor. Entrando en detalle en el método `linkC( )` se instacia el socket donde se le da el host, siendo este "LocalHost", y un puerto, "7777", por medio del cual es que se da la conexión como tal, además este contiene la variable "sender" a la cual se le asigna como el canal para poder realizar la transferencia de datos, en cuanto al método `linkS( )` este de igual manera cuenta con la instanciación del socket del servidor al cual se le asigna el puerto "7777" para realizar la conexión y además se acepta la llegada del socket del cliente, nuevamente se asigna la variable "sender" como canal de envío y se da inicio a los hilos creados.  
 
 
 
