@@ -70,6 +70,6 @@ Son entonces los anteriores algunos de los algoritmos desarrollados en el códig
 
 **e. Problemas(bugs) encontrados en el trabajo:**
 
-* Un posible bug que se puede llegar a presentar es que en alguna de las ejecuciones completas del programa, uno de los jugadores podría llegar a salirse de los límites dados, incluso llegar a desaparecer, esto como se menciona es algo que sucede en escasas ocasiones puesto que la maoyría de test que se le hicieron al estar por completo tuvieron una ejecución completa exitosa.
+* Un posible bug que se puede llegar a presentar es que en alguna de las ejecuciones completas del programa, uno de los jugadores podría llegar a salirse de los límites que se le dan, incluso llegar a desaparecer, esto como se menciona es algo que sucede en escasas ocasiones puesto que la mayoría de pruebas que se le hicieron de forma completa tuvieron una ejecución exitosa.
 
 *** 
