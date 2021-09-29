@@ -36,6 +36,7 @@ El problema que se presenta es la elaboración de un juego de mesa para dos juga
 
 **b. Diagrama de clases:**
 
+![](https://cdn.discordapp.com/attachments/882335084382912533/892614058174476298/Diagrama_en_blanco_1.png)
 
 ***
 
